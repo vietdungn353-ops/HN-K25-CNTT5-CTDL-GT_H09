@@ -52,5 +52,7 @@ def th4():
 
 truong_hop(1, "Hàng rỗng, gọi roi_hang(\"VX-111\")", th1)
 truong_hop(2, "Hàng chỉ có VX-111, khách tiêm đó rời hàng", th2)
-truong_hop(3, "Hàng VX-111, VX-222, VX-333; khách tiêm cuối rời hàng, sau đó thêm VX-444", th3)
-truong_hop(4, "Hàng VX-111, VX-222; gọi roi_hang(\"VX-999\") (không có trong hàng)", th4)
+truong_hop(
+    3, "Hàng VX-111, VX-222, VX-333; khách tiêm cuối rời hàng, sau đó thêm VX-444", th3)
+truong_hop(
+    4, "Hàng VX-111, VX-222; gọi roi_hang(\"VX-999\") (không có trong hàng)", th4)
